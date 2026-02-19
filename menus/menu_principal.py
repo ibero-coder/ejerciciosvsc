@@ -1,8 +1,7 @@
-from ejercicios.ejercicio_1 import ejercicio_1
-from ejercicios.ejercicio_2 import ejercicio_2
-from ejercicios.ejercicio_3 import ejercicio_3
-from ejercicios.ejercicio_4 import ejercicio_4
-
+from POO.clases.ejercicio1_poo import Ejercicio1
+from POO.clases.ejercicio2_poo import Ejercicio2
+from POO.clases.ejercicio3_poo import Ejercicio3
+from POO.clases.ejercicio4_poo import Ejercicio4
 
 
 def menu_principal():
@@ -17,13 +16,21 @@ def menu_principal():
 
         match(op):
             case 1:
-                ejercicio_1()
+                test=Ejercicio1()
+                test.leerdatos()
+                test.realizarcalculos()
+                test.mostrarresultados()
             case 2:
-                ejercicio_2()
+                test=Ejercicio2()
+                test.verificar_contraseña()
             case 3:
-                ejercicio_3()
+                test=Ejercicio3()
+                test.solicitar_palabra()
             case 4:
-                ejercicio_4()
+                test=Ejercicio4()
+                test.leerdatos()
+                test.realizar_calculos()
+                test.mostrar_resultados()
             case 5:
                 break
             case _:
